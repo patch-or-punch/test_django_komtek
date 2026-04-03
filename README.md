@@ -17,5 +17,7 @@ docker run -d -p 8000:8000 --name medical_directory medical_directory
 docker logs -f medical_directory
 
 API: http://localhost:8000/api/refbooks/
+
 Swagger: http://localhost:8000/swagger/
+
 Admin: http://localhost:8000/admin/ (admin/admin123)
